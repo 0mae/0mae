@@ -11,6 +11,61 @@ execute:
 
 ::: {.scroll-box}
 
+**2026/10/20. 共著に加わった論文が mSystems 誌から公開されました！**<br>
+<div style="margin-left: 1em;">
+Nishino S, Tominaga K, Omae K, Deguchi T, Hamasaki K, Yoshizawa S, Nishimura Y. "Functional unknomics of the SAR11 clade reveal hidden genetic potential underlying adaptation to bottom-up and top-down pressures". [*mSystems* (2026)](https://doi.org/10.1128/msystems.01026-26)
+</div>
+
+**2026/08/20. ポスター発表を行いました。**<br>
+<div style="margin-left: 1em;">
+The 20th International Symposium on Microbial Ecology (ISUME) (オークランド、ニュージーランド)
+</div>
+
+**2026/08/27-28. ポスター発表を行いました。**<br>
+<div style="margin-left: 1em;">
+生物無機化学 生命金属科学 炭酸塩生物学 元素生命学 合同夏合宿 (上郷森の家、神奈川県横浜市)
+</div>
+
+**2026/08/17. 共著に加わった論文のプレプリントが公開されました！**<br>
+<div style="margin-left: 1em;">
+Nishino S, Tominaga K, Itoh H, Omae K, Hamasaki K, Yoshizawa S, Nishimura Y. "SAR11 Genome Atlas: a genome and gene catalog for functional profiling of the most abundant bacterial clade in the ocean". [*bioRxiv* (2026)](https://doi.org/10.64898/2026.08.15.744057)
+</div>
+
+**2026/01/30. 共著に加わった論文が mSystems 誌から公開されました！**<br>
+<div style="margin-left: 1em;">
+Nakagawa Y, Amikura K, Omae K, Suzuki S. "Group I introns in tRNA genes of Patescibacteria". [*mSystems* (2026)](https://doi.org/10.1128/msystems.01536-25)
+</div>
+
+**2026/01/20. 口頭発表を行いました。**<br>
+<div style="margin-left: 1em;">
+The 10th RIKEN Life Science Retreat (PLAZA VERDE NUMAZU、静岡県沼津市)
+</div>
+
+**2025/11/24. 共著に加わった論文が Acta biochimica et biophysica Sinica 誌から公開されました！**<br>
+<div style="margin-left: 1em;">
+Zhao Z, Omae K, Iwasaki W, Zhang Z, Pan F, Lee E-J, Ito K, Hattori M. "Bioinformatics classification of the MgtE Mg2+ channel and <i>de novo</i> protein design for the stabilization of its novel subclass". [*Acta Biochimica et Biophysica Sinica* (2025)](https://doi.org/10.3724/abbs.2025224)
+</div>
+
+**2025/11/04. 共著に加わった論文のプレプリントが公開されました！**<br>
+<div style="margin-left: 1em;">
+Chan LI, Omae K, Brown CR, Amikura KI, Ekemezie CL, Clark J, Nishide K, Helena-Bueno K, Palmowski P, Porter A, Suzuki S, Melnikov SV. "The evolution lifecycle of ribosome hibernation factors". [*bioRxiv* (2025)](https://doi.org/10.1101/2025.11.04.686544)
+</div>
+
+**2025/09/08. 自由集会「COx バイオロジー：炭素循環に刻まれた生命進化」を開催し、口頭発表を行いました！**<br>
+<div style="margin-left: 1em;">
+日本微生物生態学会第 38 回東京大会 (東京科学大学、東京都大田区)
+</div>
+
+**2025/07/16. ポスター発表を行いました。**<br>
+<div style="margin-left: 1em;">
+Applied and Environmental Microbiology (Gordon Research Conference) (Mount Holyoke College、マサチューセッツ州、米国)
+</div>
+
+**2025/05/29. 口頭発表を行いました。**<br>
+<div style="margin-left: 1em;">
+日本地球惑星科学連合2025年大会 (幕張メッセ、千葉県千葉市)
+</div>
+
 **2025/05/10. 共著に加わった論文のプレプリントが公開されました！**<br>
 <div style="margin-left: 1em;">
 Nishimura *et al*. "CORGIAS: identifying correlated gene pairs by considering evolutionary history in a large-scale prokaryotic genome dataset". [*bioRxiv* (2025)](https://doi.org/10.1101/2025.05.07.652372) / [X post (@ynishimuraLv)](https://x.com/ynishimuraLv/status/1921396105838797230)

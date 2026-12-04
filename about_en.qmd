@@ -11,6 +11,61 @@ execute:
 
 ::: {.scroll-box}
 
+**2026/10/20. A paper I co-authored has been published in the mSystems Journal!**<br>
+<div style="margin-left: 1em;">
+Nishino S, Tominaga K, Omae K, Deguchi T, Hamasaki K, Yoshizawa S, Nishimura Y. "Functional unknomics of the SAR11 clade reveal hidden genetic potential underlying adaptation to bottom-up and top-down pressures". [*mSystems* (2026)](https://doi.org/10.1128/msystems.01026-26)
+</div>
+
+**2026/08/20. Gave a poster presentation**<br>
+<div style="margin-left: 1em;">
+The 20th International Symposium on Microbial Ecology (ISUME) (Auckland, New Zealand).
+</div>
+
+**2026/08/27-28. Gave a poster presentation**<br>
+<div style="margin-left: 1em;">
+Joint Summer Camp for Bioinorganic Chemistry, Life Metal Science, Carbonate Biology, and Elemental Life Science (Kamigou-Mori-no-Ie, Yokohama, Kanagawa).
+</div>
+
+**2026/08/17. A preprint I co-authored is now available!**<br>
+<div style="margin-left: 1em;">
+Nishino S, Tominaga K, Itoh H, Omae K, Hamasaki K, Yoshizawa S, Nishimura Y. "SAR11 Genome Atlas: a genome and gene catalog for functional profiling of the most abundant bacterial clade in the ocean". [*bioRxiv* (2026)](https://doi.org/10.64898/2026.08.15.744057)
+</div>
+
+**2026/01/30. A paper I co-authored has been published in the mSystems Journal!**<br>
+<div style="margin-left: 1em;">
+Nakagawa Y, Amikura K, Omae K, Suzuki S. "Group I introns in tRNA genes of Patescibacteria". [*mSystems* (2026)](https://doi.org/10.1128/msystems.01536-25)
+</div>
+
+**2026/01/20. Gave an oral presentation**<br>
+<div style="margin-left: 1em;">
+The 10th RIKEN Life Science Retreat (PLAZA VERDE NUMAZU, Numazu, Shizuoka).
+</div>
+
+**2025/11/24. A paper I co-authored has been published in the Acta Biochimica et Biophysica Sinica Journal!**<br>
+<div style="margin-left: 1em;">
+Zhao Z, Omae K, Iwasaki W, Zhang Z, Pan F, Lee E-J, Ito K, Hattori M. "Bioinformatics classification of the MgtE Mg2+ channel and <i>de novo</i> protein design for the stabilization of its novel subclass". [*Acta Biochimica et Biophysica Sinica* (2025)](https://doi.org/10.3724/abbs.2025224)
+</div>
+
+**2025/11/04. A preprint I co-authored is now available!**<br>
+<div style="margin-left: 1em;">
+Chan LI, Omae K, Brown CR, Amikura KI, Ekemezie CL, Clark J, Nishide K, Helena-Bueno K, Palmowski P, Porter A, Suzuki S, Melnikov SV. "The evolution lifecycle of ribosome hibernation factors". [*bioRxiv* (2025)](https://doi.org/10.1101/2025.11.04.686544)
+</div>
+
+**2025/09/08. Organized the symposium "COx Biology: Tracing the Evolution of Life Through the Carbon Cycle" and gave an oral presentation!**<br>
+<div style="margin-left: 1em;">
+Japanese Society of Microbial Ecology (JSME), The 38th Tokyo Meeting (Tokyo Science University, Ota, Tokyo).
+</div>
+
+**2025/07/16. Gave a poster presentation**<br>
+<div style="margin-left: 1em;">
+Applied and Environmental Microbiology (Gordon Research Conference) (Mount Holyoke College, Massachusetts, United States).
+</div>
+
+**2025/05/29. Gave an oral presentation**<br>
+<div style="margin-left: 1em;">
+Japan Geoscience Union Meeting 2025 (Makuhari Messe, Chiba, Chiba).
+</div>
+
 **2025/05/10. A preprint I co-authored is now available!**<br>
 <div style="margin-left: 1em;">
 Nishimura *et al*. "CORGIAS: identifying correlated gene pairs by considering evolutionary history in a large-scale prokaryotic genome dataset". [*bioRxiv* (2025)](https://doi.org/10.1101/2025.05.07.652372) / [X post (@ynishimuraLv)](https://x.com/ynishimuraLv/status/1921396105838797230)
