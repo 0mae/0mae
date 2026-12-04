@@ -126,11 +126,13 @@ Nishida *et al*. "Construction of multiple metagenome assembled genomes containi
 
 <div style="margin-left: 1em;">
 
-**2020Mar.** 京都大学大学院 農学研究科 応用生物科学専攻 博士後期 修了<br>
-（博士論文：[好熱性水素生成一酸化炭素資化菌のゲノム解析及び分子生態学的研究](https://doi.org/10.14989/doctor.k22485)）<br>
-**2016Mar.** 京都大学大学院 農学研究科 応用生物科学専攻 修士課程 修了<br>
-（修士論文：新規一酸化炭素資化性好熱菌のゲノム解析を通じたCO代謝の多様性）<br>
-**2014Mar.** 京都大学 農学部 資源生物科学科 卒業<br>
+**2020/03.** 京都大学大学院 農学研究科 応用生物科学専攻 博士後期 修了<br>
+（博士論文：[好熱性水素生成一酸化炭素資化菌のゲノム解析及び分子生態学的研究](https://doi.org/10.14989/doctor.k22485)）
+
+**2016/03.** 京都大学大学院 農学研究科 応用生物科学専攻 修士課程 修了<br>
+（修士論文：新規一酸化炭素資化性好熱菌のゲノム解析を通じたCO代謝の多様性）
+
+**2014/03.** 京都大学 農学部 資源生物科学科 卒業<br>
 
 </div>
 
@@ -138,19 +140,38 @@ Nishida *et al*. "Construction of multiple metagenome assembled genomes containi
 
 <div style="margin-left: 1em;">
 
-**2025Apr-Now. 研究員**<br>
+**2025/04-現在. 研究員**<br>
 理化学研究所 開拓研究所 [鈴木地球・惑星生命科学研究室](https://suzukimicrobe.riken.jp/)
 
-**2024Apr-2025Mar. 研究員**<br>
+**2024/04-2025/03. 研究員**<br>
 理化学研究所 開拓研究本部 [鈴木地球・惑星生命科学研究室](https://suzukimicrobe.riken.jp/)
 
-**2020Apr-2024Mar. 特任研究員**<br>
+**2020/04-2024/03. 特任研究員**<br>
 東京大学大学院 新領域創成科学研究科 先端生命科学専攻
 
-**2016Apr-2019Mar. 日本学術振興会 特別研究員 (DC1)**<br>
+**2016/04-2019/03. 日本学術振興会 特別研究員 (DC1)**<br>
 京都大学大学院 農学研究科 応用生物科学専攻（[海洋分子微生物学分野](http://www.google.com/url?q=http%3A%2F%2Fwww.microbiology.marine.kais.kyoto-u.ac.jp%2F&sa=D&sntz=1&usg=AOvVaw1hlrXyxdodQNS_s643cNXA)）
 
 </div>
+
+### Conferences
+
+<div style="margin-left: 1em;">
+
+**2026/02-現在**<br>
+International Society for Microbial Ecology (ISME)
+
+**2015/10-現在**<br>
+日本微生物生態学会 (JSME)
+
+**2015/03-現在**<br>
+ゲノム微生物学会 (SGMJ)
+
+**2014/09-2019/03**<br>
+日本水産学会 (JSFS)
+
+</div>
+
 
 # Research topics {{< fa microscope >}}
 
@@ -168,16 +189,16 @@ Nishida *et al*. "Construction of multiple metagenome assembled genomes containi
 
 <div style="margin-left: 1em;">
 
-**2025Mar-Now.**<br>
+**2025/03-現在**<br>
 [病原体感染の高感度かつ堅牢な診断のための人工細胞 (ACROPATH)](https://acropath.leeds.ac.uk/%e3%83%9b%e3%83%bc%e3%83%a0/)（AMED ASPIRE; UKRI Medical Research Council）
 
-**2024Apr-Now.**<br>
+**2024/04-現在**<br>
 [CO 環境の生命惑星化学：CO world](https://co-world.jp/)（学術変革領域研究(A)：A03 生物班）
 
-**2020Apr-2024Mar.**<br>
+**2020/04-2024/03**<br>
 DNA 配列空間に新規機能を予測する情報技術（CREST プロジェクト）
 
-**2014Apr-2020Mar.**<br>
+**2014/04-2020/03**<br>
 好熱性水素生成型一酸化炭素資化菌のゲノム解析・分子生態
 
 </div>
@@ -202,11 +223,11 @@ DNA 配列空間に新規機能を予測する情報技術（CREST プロジェ�
 
 <div style="margin-left: 1em;">
 
-**2023年8月-2025年3月**<br>
+**2023/08-2025/03**<br>
 対偶ネットワークが駆動する効率的な遺伝資源開発<br>
 （日本学術振興会  科学研究費助成事業  研究活動スタート支援）
 
-**2016年4月-2019年3月**<br>
+**2016/04-2019/03**<br>
 水素生産利用に向けた熱水環境微生物による未知一酸化炭素代謝サイクルの解明<br>
 （日本学術振興会  科学研究費助成事業  特別研究員奨励費）
 
