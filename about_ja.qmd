@@ -111,6 +111,9 @@ Nishida *et al*. "Construction of multiple metagenome assembled genomes containi
 
 <div style="margin-left: 1em;">
 
+**2025Mar-Now.**<br>
+[病原体感染の高感度かつ堅牢な診断のための人工細胞 (ACROPATH)](https://acropath.leeds.ac.uk/%e3%83%9b%e3%83%bc%e3%83%a0/)（AMED ASPIRE; UKRI Medical Research Council）
+
 **2024Apr-Now.**<br>
 [CO 環境の生命惑星化学：CO world](https://co-world.jp/)（学術変革領域研究(A)：A03 生物班）
 

@@ -111,6 +111,9 @@ Microbiology {{< fa bacterium >}}, Extremophiles {{< fa volcano >}}, Bioinformat
 
 <div style="margin-left: 1em;">
 
+**2025Mar-Now.**<br>
+[Artificial cells for highly sensitive and robust diagnosis of pathogen infections (ACROPATH)](https://acropath.leeds.ac.uk/)（AMED ASPIRE; UKRI Medical Research Council）
+
 **2024Apr-Now.**<br>
 [Geochemistry of CO worlds](https://en.co-world.jp/) (Transformative Research Areas (A): A03 Biology Group)
 
