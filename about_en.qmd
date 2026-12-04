@@ -127,7 +127,9 @@ Society of Genome Microbiology, Japan (SGMJ), The 16th Annual Meeting (Online).
 <div style="margin-left: 1em;">
 
 **2020Mar.** Ph.D., Division of Applied Biosciences, Kyoto University<br>
+(Ph.D. thesis: [Genomic and molecular ecological studies on thermophilic hydrogenogenic carboxydotrophs](https://doi.org/10.14989/doctor.k22485))<br>
 **2016Mar.** Master of Agriculture, Division of Applied Biosciences, Kyoto University<br>
+（Master's thesis: Genomic analysis of novel carbon monoxide-utilizing thermophiles and diversity of CO metabolism）<br>
 **2014Mar.** Bachelor of Agriculture, Department of Bioresource Science, Kyoto University<br>
 
 </div>

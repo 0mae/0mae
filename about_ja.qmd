@@ -127,7 +127,9 @@ Nishida *et al*. "Construction of multiple metagenome assembled genomes containi
 <div style="margin-left: 1em;">
 
 **2020Mar.** 京都大学大学院 農学研究科 応用生物科学専攻 博士後期 修了<br>
+（博士論文：[好熱性水素生成一酸化炭素資化菌のゲノム解析及び分子生態学的研究](https://doi.org/10.14989/doctor.k22485)）<br>
 **2016Mar.** 京都大学大学院 農学研究科 応用生物科学専攻 修士課程 修了<br>
+（修士論文：新規一酸化炭素資化性好熱菌のゲノム解析を通じたCO代謝の多様性）<br>
 **2014Mar.** 京都大学 農学部 資源生物科学科 卒業<br>
 
 </div>
